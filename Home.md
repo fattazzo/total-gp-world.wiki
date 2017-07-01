@@ -1,4 +1,4 @@
-<p><img align="left" src="https://github.com/fattazzo/formula-1-world/wiki/images/logo.png" height=100px><br>
+<p><img align="left" src="https://github.com/fattazzo/formula-1-world/wiki/images/logo.png" height=100px>
 
 ## Tutte le informazioni del mondo della Formula 1 dal 1950 ad oggi
 </p>
