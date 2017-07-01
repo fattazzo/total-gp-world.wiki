@@ -15,6 +15,11 @@ La stagione corrente di riferimento è riportata accanto al titolo dell'applicaz
 
 ### Sezioni principali
 <img align="left" src="https://github.com/fattazzo/formula-1-world/wiki/images/sez_princ.png"> 
-A. Classifica piloti: Questa sezione rappresenta la classifica attuale dei piloti per la stagione selezionata. Viene visualizzata la prima parte della classifica mentre cliccando su di essa un'animazione ne mostrerà la rimanente e viceversa.
-B. Classifica costruttori: 
-C. Prossima gara
+
+**A. Classifica piloti**: Questa sezione rappresenta la classifica attuale dei piloti per la stagione selezionata. Viene visualizzata la prima parte della classifica mentre cliccando su di essa un'animazione ne mostrerà la rimanente e viceversa.
+
+**B. Classifica costruttori:** Il funzionamento è analogo alla sezione A con la sola differenza dei dati riferiti ai costruttori del mondiale selezionato.
+
+**C. Prossima gara:** I dati di questa sezione vengono caricati esclusivamente per il mondiale in corso. Le informazioni presenti riguardano il nome del circuito, la città e lo stato. Per ognuno, nella parte centrale, viene riportata l'immagine che, una volta cliccata, verrà visualizzata a tutto schermo con la possibilità di eseguirne lo zoom.
+
+Nella parte sinistra in basso è riportata la data della gara e l'ora nel proprio fuso orario.
