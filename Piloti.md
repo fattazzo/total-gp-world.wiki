@@ -1,4 +1,4 @@
-<a href="https://github.com/fattazzo/formula-1-world/wiki/images/drivers.png" target="_blank">
+<a href="../images/drivers.png" target="_blank">
 <img align="left" src="https://github.com/fattazzo/formula-1-world/wiki/images/drivers.png" height=350> 
 </a>
 
