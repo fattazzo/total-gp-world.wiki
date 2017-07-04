@@ -25,6 +25,7 @@ Per ogni pilota è possibile visualizzare le informazioni dettagliate suddivise 
 <a href="images/driver_progress.png" target="_blank">
 <img src="images/driver_progress.png" height=300> 
 </a>
+
 Rappresenta i risultati del pilota nella stagione corrente.
 
 <a name='ranking'/>
@@ -33,6 +34,7 @@ Rappresenta i risultati del pilota nella stagione corrente.
 <a href="images/driver_ranking.png" target="_blank">
 <img src="images/driver_ranking.png" height=300> 
 </a>
+
 Nel primo grafico vengono riportate le posizioni del pilota per ogni gara disputata mentre nel secondo i punti ottenuti comparati con quelli del pilota in testa al mondiale.
 
 <a name='info'/>
@@ -41,4 +43,5 @@ Nel primo grafico vengono riportate le posizioni del pilota per ogni gara disput
 <a href="images/driver_info.png" target="_blank">
 <img src="images/driver_info.png" height=300> 
 </a>
+
 Informazioni generali del pilota.
