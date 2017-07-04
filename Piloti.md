@@ -13,4 +13,4 @@ Per ogni pilota viene visualizzata:
 
 Con il menu "**a>z**" presente il alto a destra nella toolbar è possible cambiare l'ordinamento di visualizzazione scegliendo fra quello per **nome** (predefinito) o **numero**.
 
-Per aggiornare l'elenco è sufficiente eseguire uno swipe verso il basso sulla lista.
+Per aggiornare l'elenco è sufficiente eseguire uno swipe verso il basso sulla lista. Durante l'aggiornamento verrà visualizzata un'animazione di caricamento che scomparirà appena i dati saranno disponibili.
