@@ -2,4 +2,5 @@
 * [[Home]]
 * [[Piloti]]
   * [[Progress|piloti#progress]]
-  * [[Classifica|piloti#classifica]]
+  * [[Classifica|piloti#ranking]]
+  * [[Info|piloti#info]]
