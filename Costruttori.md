@@ -1,6 +1,13 @@
 <a href="images/constructors.png" target="_blank">
-<img src="images/constructors.png" height=300> 
+<img align="left" src="images/constructors.png" height=300> 
 </a>
+
+Questa sezione elenca tutti i costruttori partecipanti alla stagione selezionata.
+
+I dati presenti sono:
+
+* la bandiera della nazione del costruttore
+* il nome del team
 
 ***
 
