@@ -31,7 +31,7 @@ Rappresenta i risultati di ogni pilota del team per la stagione corrente.
 
 ### Info
 <a href="images/constructor_info.png" target="_blank">
-<img align="left" src="images/constructor_info.png" height=300> 
+<img src="images/constructor_info.png" height=300> 
 </a>
 
 Informazioni generali del team.
