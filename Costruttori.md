@@ -12,6 +12,8 @@ I dati presenti sono:
 
 Per aggiornare l'elenco è sufficiente eseguire uno swipe verso il basso sulla lista. Durante l'aggiornamento verrà visualizzata un'animazione di caricamento che scomparirà appena i dati saranno disponibili.
 
+<br><br><br><br>
+
 ***
 
 <a name='progress'/>
