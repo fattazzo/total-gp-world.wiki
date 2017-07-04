@@ -6,4 +6,4 @@
   * [[Info|piloti#info]]
 * [[Costruttori]]
   * [[Progress|costruttori#progress]]
-  * [[Info|costructor#info]]
+  * [[Info|costruttori#info]]
