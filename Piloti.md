@@ -22,14 +22,20 @@ Per ogni pilota è possibile visualizzare le informazioni dettagliate suddivise 
 <a name='progress'/>
 
 ### Progress
-![Driver progress](images/driver_progress.png =50x150)
+<a href="driver_progress.png" target="_blank">
+<img src="driver_progress.png" height=300> 
+</a>
 
 <a name='classifica'/>
 
 ### Classifica
-![Driver ranking](images/driver_ranking.png)
+<a href="driver_ranking.png" target="_blank">
+<img src="driver_ranking.png" height=300> 
+</a>
 
 <a name='info'/>
 
 ### Info
-![Driver info](images/driver_info.png)
+<a href="driver_info.png" target="_blank">
+<img src="driver_info.png" height=300> 
+</a>
