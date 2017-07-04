@@ -22,7 +22,7 @@ Per ogni pilota è possibile visualizzare le informazioni dettagliate suddivise 
 <a name='progress'/>
 
 ### Progress
-![Driver progress](images/driver_progress.png =250x)
+![Driver progress](images/driver_progress.png =250x250)
 
 <a name='classifica'/>
 
