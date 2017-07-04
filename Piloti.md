@@ -26,7 +26,7 @@ Per ogni pilota è possibile visualizzare le informazioni dettagliate suddivise 
 <img src="driver_progress.png" height=300> 
 </a>
 
-<a name='classifica'/>
+<a name='ranking'/>
 
 ### Classifica
 <a href="driver_ranking.png" target="_blank">
