@@ -19,8 +19,27 @@ Per aggiornare l'elenco è sufficiente eseguire uno swipe verso il basso sulla l
 
 Per ogni pilota è possibile visualizzare le informazioni dettagliate suddivise nelle seguenti sezioni:
 
-##Progress: sdsdsd
+<a name='progress'/>
 
-##Classifica: fsfsf s fsf  rs
+### Progress
 
-##Info: srf s fs rfoskr psk 
+<a href="images/driver_progress.png" target="_blank">
+<img align="left" src="images/driver_progress.png" height=300> 
+</a>
+
+
+<a name='classifica'/>
+
+### Classifica
+
+<a href="images/driver_ranking.png" target="_blank">
+<img align="left" src="images/driver_ranking.png" height=300> 
+</a>
+
+<a name='info'/>
+
+### Info
+
+<a href="images/driver_info.png" target="_blank">
+<img align="left" src="images/driver_info.png" height=300> 
+</a>
