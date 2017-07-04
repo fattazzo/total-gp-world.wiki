@@ -16,6 +16,8 @@ Per aggiornare l'elenco è sufficiente eseguire uno swipe verso il basso sulla l
 
 ***
 
+Per ogni team è possibile visualizzare le informazioni dettagliate suddivise nelle seguenti sezioni:
+
 <a name='progress'/>
 
 ### Progress
@@ -23,9 +25,13 @@ Per aggiornare l'elenco è sufficiente eseguire uno swipe verso il basso sulla l
 <img src="images/constructor_progress.png" height=300> 
 </a>
 
+Rappresenta i risultati di ogni pilota del team per la stagione corrente.
+
 <a name='info'/>
 
 ### Info
 <a href="images/constructor_info.png" target="_blank">
 <img align="left" src="images/constructor_info.png" height=300> 
 </a>
+
+Informazioni generali del team.
