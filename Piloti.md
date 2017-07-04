@@ -1,0 +1,1 @@
+Questa sezione elenca tutti i piloti partecipanti alla stagione selezionata.
