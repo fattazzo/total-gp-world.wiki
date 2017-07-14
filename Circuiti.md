@@ -18,5 +18,5 @@ Selezionando il ciucuito desiderato verranno caricate, in base agli eventi prese
 
 | Sezione | Descrizione | Presente quando |
 |:-------:|:------------|:---------------:|
-| <a href="images/races.png" target="_blank"><img align="left" src="images/races.png" height=300></a> | -           |-               
+| <a href="images/races.png" target="_blank"><img src="images/races.png" height=300></a> | -           |-               
 | -       | -           | -               |
