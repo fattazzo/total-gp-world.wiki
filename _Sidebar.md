@@ -8,3 +8,7 @@
   * [[Progress|costruttori#progress]]
   * [[Info|costruttori#info]]
 * [[Circuiti]]
+  * [[Risultati|circuiti#risultati]]
+  * [[Statistiche|circuiti#statistiche]]
+  * [[Qualifiche|circuiti#qualifiche]]
+  * [[Info|circuiti#info]]
