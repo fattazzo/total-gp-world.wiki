@@ -23,6 +23,6 @@ Selezionando il ciucuito desiderato verranno caricate, in base agli eventi prese
 | <a href="images/race_stat_pittops.png" target="_blank"><img src="images/race_stat_pittops.png" width=300></a> |  |
 | <a href="images/race_stat_positions.png" target="_blank"><img src="images/race_stat_positions.png" width=300></a> |  |
 | <a name='qualifiche'/> **Qualifiche** | **Visualizzata se sono presenti i risultati per la gara disputata** |
-| <a href="images/race_qualifications.png" target="_blank"><img src="images/race_qualifications.png" height=300></a> |  |
+| <a href="images/race_qualifications.png" target="_blank"><img src="images/race_qualifications.png" width=300></a> |  |
 | <a name='info'/> **Info** | **Visualizzata sempre** |
-| <a href="images/race_info.png" target="_blank"><img src="images/race_info.png" height=300></a> |  |
+| <a href="images/race_info.png" target="_blank"><img src="images/race_info.png" width=300></a> |  |
