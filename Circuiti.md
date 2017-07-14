@@ -1,3 +1,7 @@
+<a href="images/races.png" target="_blank">
+<img src="images/races.png" height=300> 
+</a>
+
 La sezione elenca, in ordine di data, tutte le gare della stagione visualizzandone per ognuna:
 
 * bandiera della nazione in cui si svolge
