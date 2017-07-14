@@ -1,5 +1,5 @@
 <a href="images/races.png" target="_blank">
-<img src="images/races.png" height=300> 
+<img align="left" src="images/races.png" height=300> 
 </a>
 
 La sezione elenca, in ordine di data, tutte le gare della stagione visualizzandone per ognuna:
