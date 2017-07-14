@@ -16,7 +16,13 @@ Per la stagione corrente gli eventi già disputati verranno visualizzati mostran
 
 Selezionando il ciucuito desiderato verranno caricate, in base agli eventi presenti, le seguenti sezioni:
 
-| Sezione | Descrizione | Presente quando |
-|:-------:|:------------|:---------------:|
-| <a href="images/races.png" target="_blank"><img src="images/races.png" height=300></a> | -           |-               
-| -       | -           | -               |
+| Risultati | Visualizzata se sono presenti dei risultati per la gara disputata |
+|:---:|:---|
+| <a href="images/races.png" target="_blank"><img src="images/race_results.png" height=300></a> | **Risultati.**<br/>asasas |
+| **Statistiche** | **Visualizzata se sono presenti dei risultati per la gara disputata** |
+| <a href="images/races.png" target="_blank"><img src="images/race_stat_pitstops.png" height=300></a> |  |
+| <a href="images/races.png" target="_blank"><img src="images/race_stat_positions.png" height=300></a> |  |
+| **Qualifiche** | **Visualizzata se sono presenti i risultati per la gara disputata** |
+| <a href="images/races.png" target="_blank"><img src="images/race_qualifications.png" height=300></a> |  |
+| **Info** | **Visualizzata sempre** |
+| <a href="images/races.png" target="_blank"><img src="images/race_info.png" height=300></a> |  |
