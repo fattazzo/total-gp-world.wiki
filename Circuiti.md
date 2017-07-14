@@ -18,9 +18,9 @@ Selezionando il ciucuito desiderato verranno caricate, in base agli eventi prese
 
 | Risultati | Visualizzata se sono presenti dei risultati per la gara disputata |
 |:---:|:---|
-| <a href="images/races.png" target="_blank"><img src="images/race_results.png" height=300></a> | **Risultati.**<br/>asasas |
+| <a href="images/races.png" target="_blank"><img src="images/race_results.png" height=300></a> |  |
 | **Statistiche** | **Visualizzata se sono presenti dei risultati per la gara disputata** |
-| <a href="images/races.png" target="_blank"><img src="images/race_stat_pitstops.png" height=300></a> |  |
+| <a href="images/races.png" target="_blank"><img src="images/race_stat_pittops.png" height=300></a> |  |
 | <a href="images/races.png" target="_blank"><img src="images/race_stat_positions.png" height=300></a> |  |
 | **Qualifiche** | **Visualizzata se sono presenti i risultati per la gara disputata** |
 | <a href="images/races.png" target="_blank"><img src="images/race_qualifications.png" height=300></a> |  |
