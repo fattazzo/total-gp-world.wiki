@@ -1,5 +1,8 @@
 **Wiki**
 * [[Home]]
+  * [[Cambio stagione|home#cambio_stagione]]
+  * [[Sezioni principali|home#sezioni_principali]]
+  * [[Bug e segnalazioni|home#bug_e_segnalazioni]]
 * [[Piloti]]
   * [[Progress|piloti#progress]]
   * [[Classifica|piloti#ranking]]
