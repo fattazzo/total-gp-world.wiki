@@ -2,7 +2,7 @@
 * [[Home]]
   * [[Cambio stagione|home#cambio_stagione]]
   * [[Sezioni principali|home#sezioni_principali]]
-  * [[Bug e segnalazioni|home#bug_e_segnalazioni]]
+  * [[Bug e richieste|home#bug_e_richieste]]
 * [[Piloti]]
   * [[Progress|piloti#progress]]
   * [[Classifica|piloti#ranking]]
