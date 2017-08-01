@@ -35,4 +35,4 @@ Per qualsiasi segnalazione di problemi riscontrati durante l'uso dell'applicazio
 
 La stessa funzione protrà essere utilizzata per richiedere eventuali nuove funzionalità, sezioni, statistiche, ecc...
 
-Per chiunque fosse registrato in Github la segnalazione di errori o nuove richieste sarà possibile anche direttamente tramite la sezione **[Issues](https://github.com/fattazzo/formula-1-world/issues)** del repository creando un [nuovo bug o richiesta](https://github.com/fattazzo/formula-1-world/issues/new)
+Per chiunque fosse registrato in Github la segnalazione di errori o nuove richieste sarà possibile anche direttamente tramite la sezione **[Issues](https://github.com/fattazzo/formula-1-world/issues)** del repository creando un [nuovo bug o richiesta](https://github.com/fattazzo/formula-1-world/issues/new).
