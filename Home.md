@@ -24,3 +24,15 @@ La stagione corrente di riferimento è riportata accanto al titolo dell'applicaz
 **C. Prossima gara:** I dati di questa sezione vengono caricati esclusivamente per il mondiale in corso. Le informazioni presenti riguardano il nome del circuito, la città e lo stato. Per ognuno, nella parte centrale, viene riportata l'immagine che, una volta cliccata, verrà visualizzata a tutto schermo con la possibilità di eseguirne lo zoom.
 
 Nella parte sinistra in basso è riportata la data della gara e l'ora nel proprio fuso orario.
+
+
+***
+
+
+### Segnalazione problemi / Richiesta nuove funzionalità
+
+Per qualsiasi segnalazione di problemi riscontrati durante l'uso dell'applicazione è disponibile, nella sezione principale nel menu delle opzioni ( posizionato in alto a destra ), la funzione "**Segnala un problema**" che una volta selezionata aprirà automaticamente il browser proponendo un form per la descrizione del problema.
+
+La stessa funzione protrà essere utilizzata per richiedere eventuali nuove funzionalità, sezioni, statistiche, ecc...
+
+Per chiunque fosse registrato in Github la segnalazione di errori o nuove richieste sarà possibile anche direttamente tramite la sezione **[Issues](https://github.com/fattazzo/formula-1-world/issues)** del repository creando un [nuovo bug o richiesta](https://github.com/fattazzo/formula-1-world/issues/new)
