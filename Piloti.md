@@ -1,5 +1,5 @@
 <a href="images/drivers.png" target="_blank">
-<img align="left" src="images/constructors.png" height=300> 
+<img align="left" src="images/drivers.png" height=300> 
 </a>
 
 Questa sezione elenca tutti i piloti partecipanti alla stagione selezionata.
