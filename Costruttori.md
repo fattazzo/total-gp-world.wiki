@@ -9,6 +9,7 @@ I dati presenti sono:
 
 * la bandiera della nazione del costruttore
 * il nome del team
+* il colore del team per la stagione (se disponibile)
 
 Per aggiornare l'elenco è sufficiente eseguire uno swipe verso il basso sulla lista. Durante l'aggiornamento verrà visualizzata un'animazione di caricamento che scomparirà appena i dati saranno disponibili.
 
