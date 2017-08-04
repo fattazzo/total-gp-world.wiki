@@ -28,8 +28,10 @@ La stagione corrente di riferimento è riportata accanto al titolo dell'applicaz
 **B. Classifica costruttori:** Il funzionamento è analogo alla sezione A con la sola differenza dei dati riferiti ai costruttori del mondiale selezionato.
 
 **C. Prossima gara:** I dati di questa sezione vengono caricati esclusivamente per il mondiale in corso. Le informazioni presenti riguardano il nome del circuito, la città e lo stato. Per ognuno, nella parte centrale, viene riportata l'immagine che, una volta cliccata, verrà visualizzata a tutto schermo con la possibilità di eseguirne lo zoom.
-
+A destra della location e del nome del circuito sono presenti 2 pulsanti che rispettivamente visualizzano in google maps il ciucuito in base alle sue coordinate e nel browser le informazioni presenti.
 Nella parte sinistra in basso è riportata la data della gara e l'ora nel proprio fuso orario.
+
+Nel caso in cui la stagione non fosse quella corrente la sezione "C" visualizzerà le informazioni presenti per la stagione selezionata dal sito di wikipedia.
 
 
 ***
