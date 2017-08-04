@@ -19,7 +19,9 @@ La stagione corrente di riferimento è riportata accanto al titolo dell'applicaz
 
 ### Sezioni principali
 
-<img align="left" src="https://github.com/fattazzo/formula-1-world/wiki/images/sez_princ.png"> 
+<a href="images/sez_princ.png" target="_blank">
+<img align="left" src="images/sez_princ.png" height=300> 
+</a> 
 
 **A. Classifica piloti**: Questa sezione rappresenta la classifica attuale dei piloti per la stagione selezionata. Viene visualizzata la prima parte della classifica mentre cliccando su di essa un'animazione ne mostrerà la rimanente e viceversa.
 
