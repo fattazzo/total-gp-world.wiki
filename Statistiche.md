@@ -3,6 +3,8 @@ La sezione statistiche permette di consultare tutte le informazioni che fanno ri
 <img align="center" src="images/seasons_slider.png" height=70> 
 </a>
 
+Attraverso
+
 Le tipologie dispobili sono:
 * Piloti
 * Costruttori
