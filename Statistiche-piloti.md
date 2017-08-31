@@ -2,8 +2,11 @@ In questa sezione compaiono tutte le statistiche riguardanti i piloti delle stag
 
 Le tipologie disponibili sono le seguenti:
 
-| |  |
-|:---:|:---|
-| <a href="images/stats_drivers_wins.png" target="_blank"><img src="images/stats_drivers_wins.png" width=300></a> | Vittorie |
-| <a href="images/stats_drivers_wins_nationality.png" target="_blank"><img src="images/stats_drivers_wins_nationality.png" width=300></a> | Vittorie per nazionalità |
-| <a href="images/stats_drivers_podiums.png" target="_blank"><img src="images/stats_drivers_podiums.png" width=300></a> | Podi |
+| |
+|:---:|
+| Vittorie 
+<a href="images/stats_drivers_wins.png" target="_blank"><img src="images/stats_drivers_wins.png" width=300></a>  |
+| Vittorie per nazionalità 
+<a href="images/stats_drivers_wins_nationality.png" target="_blank"><imgsrc="images/stats_drivers_wins_nationality.png" width=300></a> |
+| Podi 
+<a href="images/stats_drivers_podiums.png" target="_blank"><img src="images/stats_drivers_podiums.png" width=300></a> |
