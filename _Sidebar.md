@@ -17,4 +17,5 @@
   * [[Info|circuiti#info]]
 * [[News]]
 * [[Statistiche]]
+  * [[Statistiche piloti]]
 * [[FAQ]]
