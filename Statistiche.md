@@ -6,7 +6,7 @@ La sezione statistiche permette di consultare tutte le informazioni che fanno ri
 Tramite lo strumento di selezione delle stagioni ( vedi figura ) sarà possibile scegliere il range di anni di cui verranno riportate le statistiche semplicemente trascinando orizzontalmente i segnalini presenti sulla barra.
 
 Le tipologie dispobili sono:
-* Piloti
+* [[Statistiche piloti]]
 * Costruttori
 * Circuiti
 * Stagione
