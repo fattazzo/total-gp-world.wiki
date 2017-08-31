@@ -16,4 +16,5 @@
   * [[Qualifiche|circuiti#qualifiche]]
   * [[Info|circuiti#info]]
 * [[News]]
+* [[Statistiche]]
 * [[FAQ]]
