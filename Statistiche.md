@@ -3,7 +3,7 @@ La sezione statistiche permette di consultare tutte le informazioni che fanno ri
 <img align="center" src="images/seasons_slider.png" height=70> 
 </a>
 
-Attraverso
+Tramite lo strumento di selezione delle stagioni ( vedi figura ) sarà possibile scegliere il range di anni di cui verranno riportate le statistiche semplicemente trascinando orizzontalmente i segnalini presenti sulla barra.
 
 Le tipologie dispobili sono:
 * Piloti
