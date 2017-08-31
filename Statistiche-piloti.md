@@ -1,6 +1,9 @@
 In questa sezione compaiono tutte le statistiche riguardanti i piloti delle stagioni selezionate.
 
-Le tipologie disponibili sono:
-* Vittorie
-* Vittorie per nazionalità
-* Podi
+Le tipologie disponibili sono le seguenti:
+
+| |  |
+|:---:|:---|
+| <a href="images/stats_drivers_wins.png" target="_blank"><img src="images/stats_drivers_wins.png" width=300></a> | Vittorie |
+| <a href="images/stats_drivers_wins_nationality.png" target="_blank"><img src="images/stats_drivers_wins_nationality.png" width=300></a> | Vittorie per nazionalità |
+| <a href="images/stats_drivers_podiums.png" target="_blank"><img src="images/stats_drivers_podiums.png" width=300></a> | Podi |
