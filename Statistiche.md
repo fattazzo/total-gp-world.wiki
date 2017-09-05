@@ -7,6 +7,6 @@ Tramite lo strumento di selezione delle stagioni ( vedi figura ) sarà possibile
 
 Le tipologie dispobili sono:
 * [[Statistiche piloti]]
-* Costruttori
+* [[Statistiche piloti]]
 * Circuiti
 * Stagione
