@@ -19,4 +19,5 @@
 * [[Statistiche]]
   * [[Statistiche piloti]]
   * [[Statistiche costruttori]]
+  * [[Statistiche stagione]]
 * [[FAQ]]
