@@ -1,10 +1,10 @@
-<img align="left" src="https://github.com/fattazzo/formula-1-world/wiki/images/logo.png" height=100px>
+<img align="left" src="https://github.com/fattazzo/total-gp-world/wiki/images/logo.png" height=100px>
 
 ## Tutte le informazioni del mondo della Formula 1 dal 1950 ad oggi
 
 <br>
 
-Con **Formula 1 world** potrai avere tutte le informazioni che ti servono, risultati, classifiche, calendario aggiornato e comparazioni dalla stagione 1950 fino ad oggi.
+Con **Total GP world** potrai avere tutte le informazioni che ti servono, risultati, classifiche, calendario aggiornato e comparazioni dalla stagione 1950 fino ad oggi.
 La app è ancora in fase iniziale quindi seguiranno aggiornamenti che di volta in volta andranno ad aggiungere sempre più contenuti.
 Se qualche volenteroso indendesse dare una mano ogni aiuto è bene accetto, sono bene accetti soprattutto grafici e traduttori. 
 Questa app rimarrà sempre gratis e priva di ogni pubblicità.
@@ -12,7 +12,7 @@ Questa app rimarrà sempre gratis e priva di ogni pubblicità.
 <a name='cambio_stagione'/>
 
 ### Cambio stagione
-<img align="left" src="https://github.com/fattazzo/formula-1-world/wiki/images/title_app.png">
+<img align="left" src="https://github.com/fattazzo/total-gp-world/wiki/images/title_app.png">
 La stagione corrente di riferimento è riportata accanto al titolo dell'applicazione, presente in qualsiasi sezione principale. Per selezionare un anno diverso è sufficiente cliccare sul titolo e apparirà un dialogo di scelta.
 
 <a name='sezioni_principali'/>
@@ -44,4 +44,4 @@ Per qualsiasi segnalazione di problemi riscontrati durante l'uso dell'applicazio
 
 La stessa funzione protrà essere utilizzata per richiedere eventuali nuove funzionalità, sezioni, statistiche, ecc...
 
-Per chiunque fosse registrato in Github la segnalazione di errori o nuove richieste sarà possibile anche direttamente tramite la sezione **[Issues](https://github.com/fattazzo/formula-1-world/issues)** del repository creando un [nuovo bug o richiesta](https://github.com/fattazzo/formula-1-world/issues/new).
+Per chiunque fosse registrato in Github la segnalazione di errori o nuove richieste sarà possibile anche direttamente tramite la sezione **[Issues](https://github.com/fattazzo/total-gp-world/issues)** del repository creando un [nuovo bug o richiesta](https://github.com/fattazzo/total-gp-world/issues/new).
