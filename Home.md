@@ -1,4 +1,4 @@
-<img align="left" src="images//logo.png" height=100px>
+<img align="left" src="images//logo.png?" height=100px>
 
 ## Tutte le informazioni del mondo della Formula 1 dal 1950 ad oggi
 
