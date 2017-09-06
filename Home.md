@@ -12,7 +12,7 @@ Questa app rimarrà sempre gratis e priva di ogni pubblicità.
 <a name='cambio_stagione'/>
 
 ### Cambio stagione
-<img align="left" src="https://github.com/fattazzo/total-gp-world/wiki/images/title_app.png">
+<img align="left" src="https://github.com/fattazzo/total-gp-world/wiki/images/title_app.png" width=200px>
 La stagione corrente di riferimento è riportata accanto al titolo dell'applicazione, presente in qualsiasi sezione principale. Per selezionare un anno diverso è sufficiente cliccare sul titolo e apparirà un dialogo di scelta.
 
 <a name='sezioni_principali'/>
