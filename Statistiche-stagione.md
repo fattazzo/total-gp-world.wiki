@@ -2,9 +2,12 @@ In questa sezione compaiono tutte le statistiche riguardanti la stagione selezio
 
 Le tipologie disponibili sono le seguenti:
 
-| Vittorie piloti |
+
+| Confronto |
 |:---:|
-<a href="images/stats_season_drivers_wins.png" target="_blank"><img src="images/stats_season_drivers_wins.png" width=300></a>  |
+<a href="images/stats_season_comparison.png" target="_blank"><img src="images/stats_season_comparison.png" width=300></a>  |
+| **Vittorie piloti** 
+<a href="images/stats_season_drivers_wins.png" target="_blank"><img src="images/stats_season_drivers_wins.png" width=300></a> |
 | **Vittorie costruttori** 
 <a href="images/stats_season_constructors_wins.png" target="_blank"><img src="images/stats_season_constructors_wins.png" width=300></a> |
 | **Podi piloti** 
